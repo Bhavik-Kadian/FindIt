@@ -1,0 +1,11 @@
+item_id,item_name,category,colour,description,location,date,person_name,contact,status
+L001,Earphones,Electronics,Black,"Boat earphones in a white case, small scratch on case",Library,24-11-2026,Riya Sharma,9000000001,Open
+L002,Water Bottle,Bottle/Tiffin,Blue,Milton steel bottle with a cat sticker,Cafeteria,25-11-2026,Arjun Mehta,9000000002,Open
+L003,ID Card,ID/Documents,White,"University ID card on blue lanyard, name Kabir Singh",Academic Block,26-11-2026,Kabir Singh,9000000003,Open
+L004,Calculator,Books/Stationery,Grey/Silver,"Casio fx-991ES, name written on the back",Academic Block,27-11-2026,Sneha Gupta,9000000004,Open
+L005,Charger,Electronics,White,Samsung phone charger with white cable,Hostel,10-11-2026,Dev Malik,9000000005,Returned
+L006,Bike Key,Keys,Red,Bike key with red keychain,Parking/Bus Stop,12-11-2026,Aarav Singh,9000000006,Returned
+L007,Backpack,Bag,Black,Black backpack with laptop sleeve,Library,20-11-2026,Meera Iyer,9000000007,Open
+L008,Notebook,Books/Stationery,Blue,Blue physics notebook with name on cover,Library,21-11-2026,Tanya Arora,9000000008,Open
+L009,Power Bank,Electronics,Black,Mi 10000 mAh power bank,Library,28-11-2026,Yash Verma,9000000009,Open
+L010,Wallet,Wallet/Purse,Brown,Brown leather wallet with cards,Cafeteria,28-11-2026,Rohan Das,9000000010,Open

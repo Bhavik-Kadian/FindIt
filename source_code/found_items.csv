@@ -1,0 +1,10 @@
+item_id,item_name,category,colour,description,location,date,person_name,contact,status
+F001,Umbrella,Other,Black,Black folding umbrella,Parking/Bus Stop,12-10-2026,Security Desk,9000000020,Open
+F002,Earphones,Electronics,Black,"Boat wired earphones, white case",Library,25-11-2026,Aman Verma,9000000021,Open
+F003,Earphones,Electronics,White,White earphones without case,Library,24-11-2026,Neha Rao,9000000022,Open
+F004,Bottle,Bottle/Tiffin,Blue,"Steel bottle with cat sticker, dented bottom",Cafeteria,25-11-2026,Rahul Das,9000000023,Open
+F005,Charger,Electronics,White,Samsung phone charger with cable,Hostel,11-11-2026,Security Desk,9000000020,Returned
+F006,Earphones,Electronics,Black,"Black earphones, left side not working",Cafeteria,29-11-2026,Ishita Jain,9000000024,Open
+F007,Earphones,Electronics,Black,Boat earphones in black pouch,Library,23-11-2026,Karan Malhotra,9000000025,Open
+F008,Key,Keys,Red,Bike key with red keychain,Parking/Bus Stop,13-11-2026,Security Desk,9000000020,Returned
+F009,Hoodie,Clothing/Accessory,Grey,Grey hoodie size M,Sports Complex,05-10-2026,Security Desk,9000000020,Open
